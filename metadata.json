@@ -1,0 +1,6 @@
+{
+  "name": "Kotak Neo Infographic Generator",
+  "description": "Generate 4:5 vertical social media infographics in the 'Did You Neo?' style with customizable text and elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
